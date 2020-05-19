@@ -16,7 +16,7 @@ The LA are services that offer Complex-Event Processing as service and Real-time
 ## APIs
 
 -   [Configuration](https://docs.linksmart.eu/display/LA/IoT+agents+configuration)
--   [RESTful API Documentation](https://docs.linksmart.eu/display/LA/Open+API+Docs)
+-   [RESTful API Documentation](https://linksmart.github.io/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/data-processing-agent/master/api-docs.json)
 -   MQTT API (to come)
 -   [Java native API](https://nexus.linksmart.eu/repository/iot-agents-site/)
 
