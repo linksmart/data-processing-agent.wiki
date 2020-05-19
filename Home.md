@@ -8,23 +8,23 @@ The LA are services that offer Complex-Event Processing as service and Real-time
 
 ## Tutorials
 
--   [Getting Started](https://docs.linksmart.eu/display/LA/Getting+Started)
--   [Getting Started Pure Java](https://docs.linksmart.eu/display/LA/Getting+Started+Native+Java)
--   [Deployment](https://docs.linksmart.eu/display/LA/IoT+Data+Processing+agent+Deployment)
--   [Case Study - Smart City Application](https://docs.linksmart.eu/display/LA/Tutorial%3A+Case+Study+-+Smart+City+Application)
+-   [Getting Started](https://github.com/linksmart/data-processing-agent/wiki/Getting-Started)
+-   [Getting Started Pure Java](https://github.com/linksmart/data-processing-agent/wiki/Getting-Started-Using-Java)
+-   [Deployment](https://github.com/linksmart/data-processing-agent/wiki/IoT-Data-Processing-Agent-Deployment)
+-   [Case Study - Smart City Application](https://github.com/linksmart/data-processing-agent/wiki/Case-Study---Smart-City-Application)
 
 ## APIs
 
--   [Configuration](https://docs.linksmart.eu/display/LA/IoT+agents+configuration)
+-   [Configuration](https://github.com/linksmart/data-processing-agent/wiki/Configuration)
 -   [RESTful API Documentation](https://linksmart.github.io/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/data-processing-agent/master/api-docs.json)
 -   MQTT API (to come)
 -   [Java native API](https://nexus.linksmart.eu/repository/iot-agents-site/)
 
 ## Performance
 
--   [IoT Data-Processing Agent Results (under revision)](https://docs.linksmart.eu/display/LA/IoT+Data-Processing+Agent+Results)
+-   [IoT Data-Processing Agent Results (under revision)](https://github.com/linksmart/data-processing-agent/wiki/IoT-Data-Processing-Agent-Results)
 
 ## Advanced
 
--   [IoT Learning Agent](https://docs.linksmart.eu/display/LA/IoT+Learning+Agent)
--   [Advanced APIs](https://docs.linksmart.eu/display/LA/Advanced+APIs)
+-   [IoT Learning Agent](https://github.com/linksmart/data-processing-agent/wiki/IoT-Learning-Agent)
+-   [Advanced APIs](https://github.com/linksmart/data-processing-agent/wiki/Advanced-APIs)
