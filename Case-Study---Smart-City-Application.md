@@ -18,7 +18,7 @@ In a city, we have two arrays of sensors, one controlled by the waste company wh
 
 # Loading the Scenario
 
-To generate the scenario, we have created a docker-compose which starts three brokers, one agent, one [Service Catalog](/display/SC/Service+Catalog), and one rest endpoint. We will explain this in detail later. To load the scenario by cloning the tutorial (currently only in dev branch):
+To generate the scenario, we have created a docker-compose which starts three brokers, one agent, one [Service Catalog](https://github.com/linksmart/service-catalog), and one rest endpoint. We will explain this in detail later. To load the scenario by cloning the tutorial (currently only in dev branch):
 ```bash
 git clone https://code.linksmart.eu/scm/la/tutorial.git 
 
